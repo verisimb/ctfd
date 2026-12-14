@@ -63,6 +63,56 @@ services:
     networks:
       - internal
 
+  c1:
+    build: ./challenges/01-jwt-algorithm-confusion/app
+    restart: unless-stopped
+    ports:
+      - "8000"
+    environment:
+      FLAG: ${FLAG_C1:-<conceptual_placeholder>}
+    networks:
+      - default
+
+  c2:
+    build: ./challenges/02-idor-tenant-isolation/app
+    restart: unless-stopped
+    ports:
+      - "8000"
+    environment:
+      FLAG: ${FLAG_C2:-<conceptual_placeholder>}
+    networks:
+      - default
+
+  c3:
+    build: ./challenges/03-ssrf-metadata-boundary/app
+    restart: unless-stopped
+    ports:
+      - "8000"
+    environment:
+      FLAG: ${FLAG_C3:-<conceptual_placeholder>}
+    networks:
+      - default
+
+  c4:
+    build: ./challenges/04-race-condition-balance/app
+    restart: unless-stopped
+    ports:
+      - "8000"
+    environment:
+      FLAG: ${FLAG_C4:-<conceptual_placeholder>}
+    networks:
+      - default
+
+  c5:
+    build: ./challenges/05-prototype-pollution-config/app
+    restart: unless-stopped
+    ports:
+      - "8000"
+    environment:
+      FLAG: ${FLAG_C5:-<conceptual_placeholder>}
+    networks:
+      - default
+
 volumes:
   ctfd_uploads:
   ctfd_logs:
