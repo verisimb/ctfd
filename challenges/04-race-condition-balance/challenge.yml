@@ -1,0 +1,15 @@
+name: Concurrent Credit Ledger
+author: organizer
+category: Web
+description: >
+  Analyze a coupon redemption and credit transfer endpoint in an e-commerce
+  sandbox. Identify why overlapping requests break balance invariants.
+type: standard
+state: visible
+flags:
+  - "<conceptual_placeholder>"
+tags:
+  - web
+  - concurrency
+  - logic
+version: "0.1"

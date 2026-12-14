@@ -1,0 +1,16 @@
+name: Tenant Boundary Drift
+author: organizer
+category: Web
+description: >
+  Inspect a multi-tenant project portal where teams manage private build
+  artifacts and audit logs. Determine where resource lookups trust client-supplied
+  identifiers without checking tenant ownership.
+type: standard
+state: visible
+flags:
+  - "<conceptual_placeholder>"
+tags:
+  - web
+  - authorization
+  - idor
+version: "0.1"

@@ -1,0 +1,16 @@
+name: Recursive Config Merge
+author: organizer
+category: Web
+description: >
+  Audit a Node.js user preference endpoint that merges nested JSON settings
+  into server-side template defaults. Locate how object keys alter runtime
+  behavior during template rendering.
+type: standard
+state: visible
+flags:
+  - "<conceptual_placeholder>"
+tags:
+  - web
+  - javascript
+  - prototype-pollution
+version: "0.1"

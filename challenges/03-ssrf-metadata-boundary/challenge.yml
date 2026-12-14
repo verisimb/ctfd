@@ -1,0 +1,16 @@
+name: Link Preview Boundary
+author: organizer
+category: Web
+description: >
+  Examine a webhook and link-preview microservice that fetches remote metadata
+  for user-submitted URLs. Find the gap in outbound request validation that
+  exposes internal service responses.
+type: standard
+state: visible
+flags:
+  - "<conceptual_placeholder>"
+tags:
+  - web
+  - ssrf
+  - networking
+version: "0.1"

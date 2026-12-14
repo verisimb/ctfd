@@ -1,0 +1,17 @@
+name: Token Algorithm Trust
+author: organizer
+category: Web
+description: >
+  Review the authentication gateway for a service that accepts signed session
+  tokens and exposes an administrative status endpoint. Identify how token
+  verification handles untrusted header parameters and recover the protected
+  flag.
+type: standard
+state: visible
+flags:
+  - "<conceptual_placeholder>"
+tags:
+  - web
+  - authentication
+  - jwt
+version: "0.1"
